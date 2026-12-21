@@ -4,6 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VibeNest — Visual Stories & Community Blog</title>
+  <meta name="description" content="VibeNest: photo stories, lifestyle and travel posts from West Bengal, plus photo editing, web design and writing services." />
+  <link rel="canonical" href="https://sebybag-eng.github.io/my-vibenest/" />
+  <meta name="theme-color" content="#2E3A59" />
+  <meta property="og:title" content="VibeNest — Visual Stories & Community Blog" />
+  <meta property="og:description" content="Photo stories, lifestyle posts and creative services from West Bengal." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sebybag-eng.github.io/my-vibenest/" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script>
     tailwind.config = {
@@ -78,6 +85,8 @@
         <a href="#gallery" class="hover:text-terracotta dark:hover:text-terracotta transition-colors">Reel &amp; Gallery</a>
         <a href="#community" class="hover:text-terracotta dark:hover:text-terracotta transition-colors">Community</a>
         <a href="#work" class="hover:text-terracotta dark:hover:text-terracotta transition-colors">Work</a>
+      <a href="#guides" class="hover:text-terracotta dark:hover:text-terracotta transition-colors">Guides</a>
+      <a href="tools.html" class="hover:text-terracotta dark:hover:text-terracotta transition-colors">Free Tools</a>
         <a href="#contact" class="hover:text-terracotta dark:hover:text-terracotta transition-colors">Contact</a>
       </nav>
 
@@ -107,6 +116,8 @@
       <a href="#gallery" class="mobile-nav-link block py-1.5 hover:text-terracotta">Reel &amp; Gallery</a>
       <a href="#community" class="mobile-nav-link block py-1.5 hover:text-terracotta">Community Blog</a>
       <a href="#work" class="mobile-nav-link block py-1.5 hover:text-terracotta">Work</a>
+      <a href="#guides" class="mobile-nav-link block py-1.5 hover:text-terracotta">Guides</a>
+      <a href="tools.html" class="mobile-nav-link block py-1.5 hover:text-terracotta">Free Tools</a>
       <a href="#contact" class="mobile-nav-link block py-1.5 hover:text-terracotta">Contact</a>
       <a href="#community" class="mobile-nav-link block py-1.5 text-terracotta font-semibold">Write a Post</a>
     </div>
@@ -362,9 +373,9 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Showcase</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Services</p>
             <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink dark:text-white mt-2">
-              Featured Projects &amp; Highlights
+              Services &amp; Work
             </h2>
           </div>
 
@@ -377,6 +388,84 @@
         </div>
 
         <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Free Tool Banner -->
+    <section class="py-12 border-b border-sand dark:border-slate-800">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <a href="tools.html" class="block rounded-3xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta transition-colors p-6 sm:p-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Free Tool · ফ্রি টুল</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-2">ফ্রি টুলস</h2>
+          <p class="text-sm text-ink/70 dark:text-slate-300 mt-2">ছবির সাইজ KB-তে কমান, ছবি থেকে PDF বানান, স্টাইলিশ নাম আর বয়স হিসাব। সব ফ্রি, কিছু আপলোড হয় না।</p>
+          <span class="inline-block mt-4 px-5 py-2 rounded-full bg-terracotta text-white text-sm font-semibold">টুলগুলো দেখুন →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Guides Section -->
+    <section id="guides" class="py-16 sm:py-20 border-b border-sand dark:border-slate-800">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-6">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Guides · গাইড</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">ছবি তোলা আর ঘোরাঘুরির কাজের টিপস</h2>
+          <p class="text-sm text-ink/70 dark:text-slate-300 mt-2">ছোট ও সহজ বাংলা গাইড। ক্লিক করলে খুলবে।</p>
+        </div>
+        <details class="group rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 p-5">
+          <summary class="cursor-pointer font-serif text-lg sm:text-xl font-bold list-none flex items-center justify-between gap-3"><span>মোবাইল দিয়ে ভালো ছবি তোলার ৭টি সহজ টিপস</span><span class="text-terracotta text-sm group-open:rotate-45 transition-transform">＋</span></summary>
+          <div class="mt-4 space-y-3 text-sm sm:text-base leading-relaxed text-ink/80 dark:text-slate-300"><p>দামি ক্যামেরা ছাড়াই ফোনে সুন্দর ছবি তোলা যায়। এই সাতটা অভ্যাসই বেশিরভাগ পার্থক্য গড়ে দেয়।</p><ol class="list-decimal pl-5 space-y-1.5"><li>ছবি তোলার আগে ক্যামেরার লেন্স নরম কাপড়ে মুছে নিন। ফোনের লেন্সে আঙুলের দাগ থাকলে ছবি ঝাপসা দেখায়।</li><li>সকালের বা বিকেলের নরম আলোয় ছবি তুলুন। দুপুরের কড়া রোদে ছায়া শক্ত হয়ে যায়।</li><li>ক্যামেরার গ্রিড চালু করুন, আর বিষয়টাকে ফ্রেমের ঠিক মাঝখানে না রেখে এক পাশে রাখুন।</li><li>স্ক্রিনে যেখানে ফোকাস চান সেখানে ট্যাপ করুন, তারপর উজ্জ্বলতার স্লাইডার টেনে আলো ঠিক করুন।</li><li>জুম না করে নিজে কাছে এগিয়ে যান। জুম করলে ছবির মান কমে যায়।</li><li>ফোন স্থির রাখতে দুই হাতে ধরুন বা ট্রাইপড ব্যবহার করুন। কম আলোয় এটা সবচেয়ে বেশি কাজে লাগে।</li><li>এডিটে ব্রাইটনেস আর কনট্রাস্ট হালকা বাড়ান। বেশি এডিট করলে ছবি কৃত্রিম দেখায়।</li></ol></div>
+        </details>
+        <details class="group rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 p-5">
+          <summary class="cursor-pointer font-serif text-lg sm:text-xl font-bold list-none flex items-center justify-between gap-3"><span>ছোট ট্রিপের ব্যাগে কী কী নেবেন: প্যাকিং চেকলিস্ট</span><span class="text-terracotta text-sm group-open:rotate-45 transition-transform">＋</span></summary>
+          <div class="mt-4 space-y-3 text-sm sm:text-base leading-relaxed text-ink/80 dark:text-slate-300"><p>বেরোনোর আগের রাতে এই তালিকা মিলিয়ে নিলে শেষ মুহূর্তের ভুল কমে।</p><ul class="list-disc pl-5 space-y-1.5"><li>আইডি কার্ড, টিকিট, কিছু নগদ টাকা এবং UPI চালু ফোন।</li><li>ফোনের চার্জার ও পাওয়ার ব্যাংক। ছবি তুললে ব্যাটারি দ্রুত শেষ হয়।</li><li>নিজের নিয়মিত ওষুধ এবং একটা ছোট ফার্স্ট এইড কিট।</li><li>জলের বোতল ও হালকা খাবার।</li><li>আবহাওয়া অনুযায়ী পোশাক, সঙ্গে একটা হালকা রেইন জ্যাকেট।</li><li>আরামদায়ক জুতো। নতুন জুতো পরে হাঁটতে বেরোবেন না।</li><li>ব্যাগ যত হালকা হবে, ঘোরা তত আরামের হবে। যেটা না নিলেও চলবে, সেটা বাদ দিন।</li></ul></div>
+        </details>
+        <details class="group rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 p-5">
+          <summary class="cursor-pointer font-serif text-lg sm:text-xl font-bold list-none flex items-center justify-between gap-3"><span>কম খরচে উইকএন্ড ট্রিপ প্ল্যান করার ৫টি নিয়ম</span><span class="text-terracotta text-sm group-open:rotate-45 transition-transform">＋</span></summary>
+          <div class="mt-4 space-y-3 text-sm sm:text-base leading-relaxed text-ink/80 dark:text-slate-300"><p>বাজেট আগে ঠিক করে নিলে ছোট ট্রিপও দুশ্চিন্তাহীন হয়।</p><ol class="list-decimal pl-5 space-y-1.5"><li>আগে মোট বাজেট ঠিক করুন, তারপর যাতায়াত, থাকা আর খাওয়ায় ভাগ করুন।</li><li>যাওয়ার টিকিট ও থাকার জায়গা আগে বুক করুন। শেষ মুহূর্তে দাম বেশি পড়ে।</li><li>ছুটির ভিড়ের সময় এড়িয়ে সম্ভব হলে সপ্তাহের মাঝখানে বা অফ-সিজনে যান।</li><li>স্থানীয় খাবার ও স্থানীয় যানবাহন ব্যবহার করুন। এতে খরচ কমে, অভিজ্ঞতাও ভালো হয়।</li><li>বাজেটের বাড়তি কিছু অংশ জরুরি খরচের জন্য আলাদা রাখুন, আর যাওয়ার আগে আবহাওয়া ও খোলা-বন্ধের সময় দেখে নিন।</li></ol></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Hire / Support / Picks Section -->
+    <section id="earn" class="py-14 sm:py-20 border-b border-sand dark:border-slate-800">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-12">
+        <div class="rounded-3xl bg-slatebrand text-white p-8 sm:p-10 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div class="space-y-1">
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold">Need photos, a website or writing done?</h2>
+            <p class="text-sm text-white/80">Tell me what you need and get a quote, usually within a day.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a id="hireWhatsApp" href="#contact" class="hidden px-5 py-2.5 rounded-full bg-emerald-500 text-white text-sm font-semibold hover:bg-emerald-600">WhatsApp me</a>
+            <a id="hireEmail" href="#contact" class="px-5 py-2.5 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-terracottadark">Get a quote</a>
+          </div>
+        </div>
+
+        <div id="ad1" class="ad-unit hidden text-center"></div>
+
+        <div id="picksBlock" class="hidden space-y-5">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Recommended</p>
+            <h2 class="font-serif text-3xl font-bold mt-2">Gear for better photos &amp; stories</h2>
+          </div>
+          <div id="picksGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+          <p id="affDisc" class="hidden text-[11px] text-ink/60 dark:text-slate-400">Affiliate disclosure: some links earn me a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+        </div>
+
+        <div id="supportBlock" class="hidden rounded-3xl border border-sand dark:border-slate-800 bg-white dark:bg-slate-900 p-8 text-center space-y-4">
+          <h2 class="font-serif text-2xl font-bold">Enjoy VibeNest? Support it.</h2>
+          <p class="text-sm text-ink/70 dark:text-slate-300">Your support pays for the domain, tools and more free content.</p>
+          <div id="supportButtons" class="flex flex-wrap justify-center gap-3"></div>
+          <p id="upiLine" class="hidden text-xs text-ink/60 dark:text-slate-400"></p>
+        </div>
+
+        <form id="newsletterForm" class="hidden rounded-3xl border border-sand dark:border-slate-800 bg-white dark:bg-slate-900 p-8 text-center space-y-4">
+          <h2 class="font-serif text-2xl font-bold">Get new stories in your inbox</h2>
+          <p class="text-sm text-ink/70 dark:text-slate-300">One short email when there is something new. No spam.</p>
+          <div class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+            <input id="nlEmail" name="email" type="email" required placeholder="you@example.com" class="flex-1 px-4 py-2.5 rounded-full border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" />
+            <button type="submit" class="px-5 py-2.5 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-terracottadark">Subscribe</button>
+          </div>
+        </form>
       </div>
     </section>
 
@@ -447,6 +536,8 @@
       <p class="text-xs text-ink/60 dark:text-slate-400">Once your public website gets steady visitors, you can place your ad unit code here.</p>
     </div>
   </div>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 pb-8"><div id="ad2" class="ad-unit hidden text-center"></div></div>
 
   <!-- Footer -->
   <footer class="border-t border-sand dark:border-slate-800 py-8 bg-cream dark:bg-slate-950">
@@ -656,60 +747,12 @@
     };
 
     const PROJECTS = [
-      {
-        id: 'proj-1',
-        title: 'Personal Journal & Notes',
-        category: 'Personal',
-        summary: 'A calm space to publish short essays, lessons learned, and everyday reflections.',
-        details: 'Use this card to showcase your writing, blog posts, or personal stories. You can link directly to your favorite articles or add summaries of topics you enjoy exploring.',
-        tags: ['Writing', 'Essays', 'Notes'],
-        gradient: 'from-slatebrand to-slate-700'
-      },
-      {
-        id: 'proj-2',
-        title: 'Creative Showcase',
-        category: 'Creative',
-        summary: 'Highlight your best visual projects, artwork, videos, or photography collections.',
-        details: 'Whether you design graphics, capture photos, or produce creative work, this section gives visitors a crisp overview of what you create and what inspires your style.',
-        tags: ['Design', 'Visuals', 'Portfolio'],
-        gradient: 'from-terracotta to-amber-700'
-      },
-      {
-        id: 'proj-3',
-        title: 'Digital Project Hub',
-        category: 'Tech',
-        summary: 'Share apps, tools, or experiments you have built or contributed to.',
-        details: 'Document the problem you solved, how you built it, and the impact it made. Ideal for developers, makers, students, and anyone experimenting with new technology.',
-        tags: ['Web', 'Tools', 'Launch'],
-        gradient: 'from-emerald-700 to-teal-900'
-      },
-      {
-        id: 'proj-4',
-        title: 'Community & Collaborations',
-        category: 'Personal',
-        summary: 'Events, workshops, and meaningful partnerships with peers and local groups.',
-        details: 'Let visitors know about initiatives you lead or volunteer for, and invite them to collaborate on future projects or speaking opportunities.',
-        tags: ['People', 'Events', 'Impact'],
-        gradient: 'from-indigo-700 to-slatebrand'
-      },
-      {
-        id: 'proj-5',
-        title: 'Brand Identity Concept',
-        category: 'Creative',
-        summary: 'A cohesive visual system built with typography, color palettes, and clean layouts.',
-        details: 'Demonstrate how you think about brand clarity, audience communication, and timeless aesthetic choices across digital and print surfaces.',
-        tags: ['Branding', 'Color', 'Type'],
-        gradient: 'from-rose-700 to-terracotta'
-      },
-      {
-        id: 'proj-6',
-        title: 'Resource Collection',
-        category: 'Tech',
-        summary: 'Curated tools, guides, and recommendations you love sharing with others.',
-        details: 'Turn your website into a helpful bookmark destination by listing the apps, books, courses, or templates that genuinely save time and spark ideas.',
-        tags: ['Curation', 'Guides', 'Learning'],
-        gradient: 'from-sky-700 to-slate-800'
-      }
+      {id:'svc-1',title:'Photo Editing & Retouching',category:'Creative',summary:'Colour correction, cleanup and retouching for product, portrait and travel photos.',details:'Send me your photos and tell me the look you want. I deliver clean, consistent edits ready for Instagram, shops or print. Message me for a quote.',tags:['Photos','Editing','Social'],gradient:'from-terracotta to-amber-700'},
+      {id:'svc-2',title:'Social Media Graphics',category:'Creative',summary:'Posts, stories and banners that match your brand colours.',details:'Simple, readable designs for small shops, cafes, tutors and creators. Tell me your business and I will propose a style. Message me for a quote.',tags:['Design','Instagram','Branding'],gradient:'from-rose-700 to-terracotta'},
+      {id:'svc-3',title:'One-Page Website',category:'Tech',summary:'A fast, mobile-friendly site for your shop, service or portfolio.',details:'A clean one-page website with your photos, prices, WhatsApp button and map, hosted free. Ideal for local businesses. Message me for a quote.',tags:['Web','Mobile','Local'],gradient:'from-emerald-700 to-teal-900'},
+      {id:'svc-4',title:'Blog & Content Writing',category:'Personal',summary:'Articles and captions in Bengali or English.',details:'Travel, lifestyle and product writing in simple, natural language. Tell me the topic, length and audience. Message me for a quote.',tags:['Bengali','English','Writing'],gradient:'from-slatebrand to-slate-700'},
+      {id:'svc-5',title:'Site Setup Help',category:'Tech',summary:'Get your own site live on GitHub Pages or Netlify with a custom domain.',details:'I can set up hosting, a domain, the contact form and basic SEO so your site is ready to be found. Message me for a quote.',tags:['Hosting','Domain','SEO'],gradient:'from-sky-700 to-slate-800'},
+      {id:'svc-6',title:'Sponsored Posts',category:'Personal',summary:'Feature your product or place on VibeNest with honest photos and words.',details:'Posts are clearly marked as sponsored. Good for local cafes, stays, shops and creators. Message me for details.',tags:['Sponsor','Promotion','Local'],gradient:'from-indigo-700 to-slatebrand'}
     ];
 
     const GALLERY_ITEMS = [
@@ -781,7 +824,7 @@
     }
 
     function renderSite() {
-      document.title = siteData.name + ' — Personal Website';
+      document.title = siteData.name + ' — Visual Stories & Community Blog';
       document.getElementById('navMonogram').textContent = getMonogram(siteData.name);
       document.getElementById('navName').textContent = siteData.name;
       document.getElementById('footerName').textContent = siteData.name;
@@ -1041,12 +1084,22 @@
 
     document.getElementById('copyEmailBtn').addEventListener('click', () => copyText(siteData.email));
 
-    document.getElementById('contactForm').addEventListener('submit', (e) => {
+    document.getElementById('contactForm').addEventListener('submit', async (e) => {
       e.preventDefault();
       const name = document.getElementById('senderName').value.trim();
-      if (!name) return;
-      e.target.reset();
-      showToast('Thanks ' + name + '! Message recorded (demo mode).');
+      const email = document.getElementById('senderEmail').value.trim();
+      const msg = document.getElementById('senderMessage').value.trim();
+      if (!name || !msg) return;
+      if (MONEY.formEndpoint) {
+        try {
+          const r = await fetch(MONEY.formEndpoint,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({name,email,message:msg})});
+          if (!r.ok) throw 0;
+          e.target.reset(); showToast('Thanks ' + name + '! Your message was sent.');
+        } catch (err) { showToast('Could not send. Please email me directly.'); }
+      } else {
+        window.location.href = 'mailto:' + (siteData.email||'') + '?subject=' + encodeURIComponent('Message from ' + name) + '&body=' + encodeURIComponent(msg + '\n\nFrom: ' + name + ' <' + email + '>');
+        showToast('Opening your email app to send the message...');
+      }
     });
 
     let reelIndex = 0;
@@ -1181,7 +1234,7 @@
       applyAdPreviewState();
     });
 
-    const BLOG_KEY = 'vibenest_blog_posts_v1';
+    const BLOG_KEY = 'vibenest_blog_posts_v2';
     const DEFAULT_POSTS = [
       {
         id: 'post-1',
@@ -1196,7 +1249,7 @@
       },
       {
         id: 'post-2',
-        author: 'Aarav Roy',
+        author: 'VibeNest Team',
         category: 'Travel',
         title: 'Chasing Sunrise in the Hills',
         content: 'Woke up before dawn to watch clouds roll between misty peaks. Sometimes stepping away from city noise is the best creative reset.',
@@ -1207,7 +1260,7 @@
       },
       {
         id: 'post-3',
-        author: 'Ananya Das',
+        author: 'VibeNest Team',
         category: 'Thoughts',
         title: 'Small Habits That Actually Stick',
         content: 'Instead of chasing huge routines, focus on one tiny win every day—reading two pages, walking 15 minutes, or learning one new thing.',
@@ -1345,6 +1398,55 @@
       });
     });
 
+
+    // ===== INCOME SETTINGS: paste your own IDs between the quotes =====
+    const MONEY = {
+      whatsapp: '',          // e.g. '919XXXXXXXXX' (country code + number, no + or spaces)
+      upiId: '',             // e.g. 'yourname@okaxis'
+      buyMeCoffee: '',       // e.g. 'https://www.buymeacoffee.com/yourname' or Ko-fi link
+      amazonTag: '',         // Amazon Associates tag, e.g. 'vibenest-21'
+      formEndpoint: '',      // Formspree URL, e.g. 'https://formspree.io/f/xxxxxx'
+      newsletterEndpoint: '',// Formspree/Buttondown form URL for the subscribe box
+      adsensePublisher: '',  // e.g. 'ca-pub-1234567890123456'
+      adsenseSlot1: '',      // ad unit slot id for the banner in the middle
+      adsenseSlot2: '',      // ad unit slot id for the footer banner
+      ga4: ''                // Google Analytics ID, e.g. 'G-XXXXXXXXXX'
+    };
+    const PICKS = [
+      {name:'Phone tripod with remote', q:'phone tripod with remote', note:'Sharp, steady shots and self-portraits.'},
+      {name:'Clip-on ring light', q:'clip on ring light for phone', note:'Soft light for indoor photos and reels.'},
+      {name:'Lavalier microphone', q:'lavalier microphone for phone', note:'Clear voice for reels and videos.'},
+      {name:'Portable power bank', q:'20000mah power bank', note:'Long shooting days and travel.'},
+      {name:'Sketchbook & pen set', q:'sketchbook and fineliner pen set', note:'For slow, creative mornings.'},
+      {name:'Travel backpack', q:'travel backpack 40l', note:'Light, comfortable carry for trips.'}
+    ];
+    function setupMoney() {
+      const em = encodeURIComponent((siteData.email||'')); const nm = siteData.name||'VibeNest';
+      document.getElementById('hireEmail').href = 'mailto:'+(siteData.email||'')+'?subject='+encodeURIComponent('Quote request from '+nm)+'&body='+encodeURIComponent('Hi, I need help with: \n\nBudget: \nDeadline: ');
+      if (MONEY.whatsapp) { const w=document.getElementById('hireWhatsApp'); w.href='https://wa.me/'+MONEY.whatsapp+'?text='+encodeURIComponent('Hi, I saw your site and need a quote for: '); w.target='_blank'; w.rel='noopener'; w.classList.remove('hidden'); }
+      {
+        document.getElementById('picksGrid').innerHTML = PICKS.map(p => '<a href="https://www.amazon.in/s?k='+encodeURIComponent(p.q)+(MONEY.amazonTag?'&tag='+encodeURIComponent(MONEY.amazonTag):'')+'" target="_blank" rel="sponsored noopener noreferrer" class="block p-5 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta transition-colors"><p class="font-semibold">'+p.name+'</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">'+p.note+'</p><p class="text-xs font-semibold text-terracotta mt-3">View on Amazon ↗</p></a>').join('');
+        document.getElementById('picksBlock').classList.remove('hidden'); if (MONEY.amazonTag) document.getElementById('affDisc').classList.remove('hidden');
+      }
+      const sb = document.getElementById('supportButtons'); let hasSupport = false;
+      if (MONEY.buyMeCoffee) { sb.insertAdjacentHTML('beforeend','<a href="'+MONEY.buyMeCoffee+'" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-full bg-amber-400 text-ink text-sm font-semibold hover:bg-amber-300">Buy me a coffee ☕</a>'); hasSupport = true; }
+      if (MONEY.upiId) {
+        sb.insertAdjacentHTML('beforeend','<a href="upi://pay?pa='+encodeURIComponent(MONEY.upiId)+'&pn='+encodeURIComponent(nm)+'&cu=INR" class="px-5 py-2.5 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-terracottadark">Support via UPI</a>');
+        const ul=document.getElementById('upiLine'); ul.textContent='UPI ID: '+MONEY.upiId+' (on desktop, copy this into your UPI app)'; ul.classList.remove('hidden'); hasSupport = true;
+      }
+      if (hasSupport) document.getElementById('supportBlock').classList.remove('hidden');
+      if (MONEY.newsletterEndpoint) document.getElementById('newsletterForm').classList.remove('hidden');
+      if (MONEY.adsensePublisher) {
+        const sc=document.createElement('script'); sc.async=true; sc.crossOrigin='anonymous'; sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+MONEY.adsensePublisher; document.head.appendChild(sc);
+        [['ad1',MONEY.adsenseSlot1],['ad2',MONEY.adsenseSlot2]].forEach(([id,slot])=>{ if(!slot) return; const box=document.getElementById(id); box.innerHTML='<p class="text-[10px] uppercase tracking-widest text-ink/40 mb-1">Advertisement</p><ins class="adsbygoogle" style="display:block" data-ad-client="'+MONEY.adsensePublisher+'" data-ad-slot="'+slot+'" data-ad-format="auto" data-full-width-responsive="true"></ins>'; box.classList.remove('hidden'); try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){} });
+      }
+      if (MONEY.ga4) { const g=document.createElement('script'); g.async=true; g.src='https://www.googletagmanager.com/gtag/js?id='+MONEY.ga4; document.head.appendChild(g); window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments);}; gtag('js',new Date()); gtag('config',MONEY.ga4); }
+    }
+    document.getElementById('newsletterForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      try { const r = await fetch(MONEY.newsletterEndpoint,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({email:document.getElementById('nlEmail').value,_subject:'New subscriber'})}); if(!r.ok) throw 0; e.target.reset(); showToast('Subscribed. Thank you!'); } catch(err) { showToast('Could not subscribe right now. Please try again.'); }
+    });
+
     // Init
     initTheme();
     renderSite();
@@ -1353,6 +1455,7 @@
     updateReelSlide(0);
     startReelLoop();
     renderProjects();
+    setupMoney();
   </script>
 </body>
 </html>

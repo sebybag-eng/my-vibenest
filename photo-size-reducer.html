@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ছবির সাইজ KB-তে কমান | Photo Size Reducer 20KB 50KB 100KB — VibeNest</title>
+  <meta name="description" content="ফ্রি টুল: ছবির সাইজ 20KB, 50KB, 100KB বা আপনার পছন্দের KB-তে কমান। পাসপোর্ট সাইজ ফটো বানান। ছবি আপলোড হয় না, সব আপনার ফোনেই হয়। Reduce photo size in KB online free." />
+  <link rel="canonical" href="https://sebybag-eng.github.io/my-vibenest/photo-size-reducer.html" />
+  <meta name="theme-color" content="#2E3A59" />
+  <meta property="og:title" content="ছবির সাইজ KB-তে কমান — ফ্রি Photo Size Reducer" />
+  <meta property="og:description" content="20KB, 50KB, 100KB বা পছন্দের সাইজে ছবি কমান। পাসপোর্ট সাইজ ফটোও বানানো যায়।" />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="config.js"></script>
+  <script>
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { cream:'#F8F5F0', ink:'#1E2433', slatebrand:'#2E3A59', terracotta:'#C1694F', terracottadark:'#A4533B', sand:'#EAE3D8' } } } };
+    if (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark');
+  </script>
+</head>
+<body class="bg-cream text-ink dark:bg-slate-950 dark:text-slate-100 antialiased">
+  <header class="border-b border-sand dark:border-slate-800">
+    <div class="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 font-semibold">
+        <span class="w-8 h-8 rounded-full bg-slatebrand text-cream flex items-center justify-center text-sm font-bold">VN</span><span>VibeNest</span>
+      </a>
+      <a href="tools.html" class="text-xs font-semibold text-terracotta hover:underline">সব ফ্রি টুল</a>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-10 space-y-8">
+    <div class="space-y-2">
+      <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Free Tool · ফ্রি টুল</p>
+      <h1 class="font-serif text-3xl sm:text-4xl font-bold">ছবির সাইজ KB-তে কমান</h1>
+      <p class="text-sm sm:text-base text-ink/75 dark:text-slate-300">ফর্মে ছবি আপলোড করতে গিয়ে "সাইজ বেশি" দেখাচ্ছে? ছবি বেছে নিন, কত KB চান লিখুন, আর কমানো ছবি ডাউনলোড করুন। পাসপোর্ট সাইজ ফটোও বানানো যায়। ছবি কোথাও আপলোড হয় না, সব আপনার ফোনেই হয়।</p>
+    </div>
+
+    <section class="rounded-3xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 p-6 space-y-5">
+      <div>
+        <label class="block text-sm font-semibold mb-2" for="file">১. ছবি বেছে নিন</label>
+        <input id="file" type="file" accept="image/*" class="block w-full text-sm file:mr-3 file:px-4 file:py-2 file:rounded-full file:border-0 file:bg-slatebrand file:text-white file:font-semibold" />
+        <p id="origInfo" class="text-xs text-ink/60 dark:text-slate-400 mt-2"></p>
+      </div>
+
+      <div id="opts" class="hidden space-y-5">
+        <div>
+          <label class="block text-sm font-semibold mb-2" for="kb">২. কত KB-তে চান?</label>
+          <div class="flex flex-wrap gap-2 mb-2">
+            <button type="button" data-kb="20" class="kbBtn px-3.5 py-1.5 rounded-full text-xs font-semibold border border-sand dark:border-slate-700 hover:border-terracotta">20 KB</button>
+            <button type="button" data-kb="50" class="kbBtn px-3.5 py-1.5 rounded-full text-xs font-semibold border border-sand dark:border-slate-700 hover:border-terracotta">50 KB</button>
+            <button type="button" data-kb="100" class="kbBtn px-3.5 py-1.5 rounded-full text-xs font-semibold border border-sand dark:border-slate-700 hover:border-terracotta">100 KB</button>
+            <button type="button" data-kb="200" class="kbBtn px-3.5 py-1.5 rounded-full text-xs font-semibold border border-sand dark:border-slate-700 hover:border-terracotta">200 KB</button>
+          </div>
+          <input id="kb" type="number" min="5" value="50" class="w-32 px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" /> <span class="text-sm">KB (সর্বোচ্চ)</span>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold mb-2" for="dim">৩. ছবির মাপ</label>
+          <select id="dim" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm">
+            <option value="orig">আসল মাপই থাকুক (দরকার হলে ছোট হবে)</option>
+            <option value="passport">পাসপোর্ট সাইজ 35×45 mm (413×531 px)</option>
+            <option value="custom">নিজের মাপ (px)</option>
+          </select>
+          <div id="customBox" class="hidden flex gap-3 mt-3">
+            <input id="cw" type="number" min="20" placeholder="Width px" class="w-1/2 px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" />
+            <input id="ch" type="number" min="20" placeholder="Height px" class="w-1/2 px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" />
+          </div>
+          <p class="text-[11px] text-ink/60 dark:text-slate-400 mt-2">পাসপোর্ট বা নিজের মাপ বেছে নিলে ছবি মাঝখান থেকে কেটে ঠিক সেই মাপে আসবে।</p>
+        </div>
+
+        <button id="go" type="button" class="px-6 py-3 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-terracottadark">ছবি কমান</button>
+        <p id="msg" class="text-sm text-terracotta"></p>
+      </div>
+
+      <div id="result" class="hidden space-y-3 border-t border-sand dark:border-slate-800 pt-5">
+        <img id="out" alt="কমানো ছবি" class="max-h-72 rounded-xl border border-sand dark:border-slate-700" />
+        <p id="outInfo" class="text-sm font-semibold"></p>
+        <a id="dl" class="inline-block px-6 py-3 rounded-full bg-slatebrand text-white text-sm font-semibold hover:bg-ink">ডাউনলোড করুন (JPG)</a>
+      </div>
+    </section>
+
+    <div id="ad" class="hidden text-center"></div>
+
+    <section class="space-y-4 text-sm sm:text-base leading-relaxed text-ink/80 dark:text-slate-300">
+      <h2 class="font-serif text-2xl font-bold text-ink dark:text-white">কীভাবে ব্যবহার করবেন</h2>
+      <ol class="list-decimal pl-5 space-y-1.5">
+        <li>"ছবি বেছে নিন" চেপে গ্যালারি বা ক্যামেরা থেকে ছবি নিন।</li>
+        <li>ফর্মে যত KB চেয়েছে সেটা লিখুন, যেমন 50।</li>
+        <li>পাসপোর্ট সাইজ লাগলে সেটা বেছে নিন, তারপর "ছবি কমান" চাপুন।</li>
+        <li>নিচে ছবি আর নতুন সাইজ দেখাবে। ডাউনলোড করে ফর্মে আপলোড করুন।</li>
+      </ol>
+      <h2 class="font-serif text-2xl font-bold text-ink dark:text-white pt-2">প্রশ্ন ও উত্তর</h2>
+      <div class="space-y-3">
+        <p><strong>আমার ছবি কি কোথাও জমা হয়?</strong><br />না। ছবি আপনার ফোন বা কম্পিউটারের ব্রাউজারেই কমানো হয়, কোনো সার্ভারে যায় না।</p>
+        <p><strong>ছবির মান কি খারাপ হবে?</strong><br />সাইজ যত কমাবেন, মান কিছুটা কমবে। টুলটা আপনার দেওয়া সীমার মধ্যে সবচেয়ে ভালো মান রাখার চেষ্টা করে।</p>
+        <p><strong>কোন ফরম্যাটে ছবি পাব?</strong><br />JPG। PNG ছবি দিলেও সেটা সাদা পটভূমিসহ JPG হয়ে যাবে।</p>
+        <p><strong>ফর্মের নিয়ম আলাদা হলে?</strong><br />প্রতিটি ফর্মের মাপ ও সাইজের নিয়ম আলাদা হতে পারে। আপলোডের আগে ফর্মের নির্দেশ মিলিয়ে নিন।</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-sand dark:border-slate-800 py-6 text-center text-xs text-ink/60 dark:text-slate-400">
+    © VibeNest · <a href="tools.html" class="hover:text-terracotta">আরও ফ্রি টুল</a> · <a href="privacy.html" class="hover:text-terracotta">Privacy Policy</a> · <a href="terms.html" class="hover:text-terracotta">Terms of Use</a> · <a href="index.html#contact" class="hover:text-terracotta">Contact</a>
+  </footer>
+
+  <script>
+    // Paste your AdSense details here after approval (optional)
+    const ADS = window.ADS || { publisher: '', slot: '' };
+    const $ = id => document.getElementById(id);
+    let img = null, fileName = 'photo', outUrl = null;
+    const fmt = b => b < 1024 ? b + ' B' : (b / 1024).toFixed(1) + ' KB';
+    const msg = t => { $('msg').textContent = t || ''; };
+
+    document.querySelectorAll('.kbBtn').forEach(b => b.addEventListener('click', () => { $('kb').value = b.dataset.kb; }));
+    $('dim').addEventListener('change', e => $('customBox').classList.toggle('hidden', e.target.value !== 'custom'));
+
+    $('file').addEventListener('change', e => {
+      const f = e.target.files[0];
+      if (!f) return;
+      if (!f.type.startsWith('image/')) { alert('অনুগ্রহ করে একটি ছবি বেছে নিন।'); return; }
+      fileName = f.name.replace(/\.[^.]+$/, '') || 'photo';
+      const url = URL.createObjectURL(f);
+      const im = new Image();
+      im.onload = () => {
+        img = im;
+        $('origInfo').textContent = 'আসল ছবি: ' + fmt(f.size) + ' · ' + im.naturalWidth + '×' + im.naturalHeight + ' px';
+        $('opts').classList.remove('hidden');
+        $('result').classList.add('hidden');
+        msg('');
+      };
+      im.onerror = () => alert('এই ছবিটি খোলা গেল না। অন্য ছবি চেষ্টা করুন।');
+      im.src = url;
+    });
+
+    function drawTo(w, h, cover) {
+      const c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      const x = c.getContext('2d');
+      x.fillStyle = '#fff'; x.fillRect(0, 0, w, h);
+      const iw = img.naturalWidth, ih = img.naturalHeight;
+      if (!cover) { x.drawImage(img, 0, 0, w, h); }
+      else {
+        const s = Math.max(w / iw, h / ih), sw = w / s, sh = h / s;
+        x.drawImage(img, (iw - sw) / 2, (ih - sh) / 2, sw, sh, 0, 0, w, h);
+      }
+      return c;
+    }
+    const toBlob = (c, q) => new Promise(r => c.toBlob(r, 'image/jpeg', q));
+
+    $('go').addEventListener('click', async () => {
+      if (!img) return;
+      msg('');
+      const target = Math.max(5, parseFloat($('kb').value) || 50) * 1024;
+      const mode = $('dim').value;
+      let w, h;
+      if (mode === 'passport') { w = 413; h = 531; }
+      else if (mode === 'custom') {
+        w = parseInt($('cw').value) || 0; h = parseInt($('ch').value) || 0;
+        if (w < 20 || h < 20) { msg('সঠিক Width ও Height লিখুন।'); return; }
+      } else {
+        w = img.naturalWidth; h = img.naturalHeight;
+        const m = Math.max(w, h);
+        if (m > 4000) { const k = 4000 / m; w = Math.round(w * k); h = Math.round(h * k); }
+      }
+      $('go').disabled = true; $('go').textContent = 'কমানো হচ্ছে...';
+      let best = null, warn = false, scale = 1;
+      try {
+        for (let attempt = 0; attempt < 15 && !best; attempt++) {
+          const cw = Math.max(20, Math.round(w * scale)), chh = Math.max(20, Math.round(h * scale));
+          const c = drawTo(cw, chh, mode !== 'orig');
+          const top = await toBlob(c, 0.95);
+          if (top.size <= target) { best = { blob: top, w: cw, h: chh, q: 0.95 }; break; }
+          let lo = 0.05, hi = 0.95, ok = null;
+          for (let i = 0; i < 7; i++) {
+            const q = (lo + hi) / 2, b = await toBlob(c, q);
+            if (b.size <= target) { ok = { blob: b, w: cw, h: chh, q }; lo = q; } else { hi = q; }
+          }
+          if (ok) { best = ok; break; }
+          if (mode !== 'orig') { best = { blob: await toBlob(c, 0.05), w: cw, h: chh, q: 0.05 }; warn = best.blob.size > target; break; }
+          scale *= 0.85;
+        }
+      } catch (err) { msg('কিছু ভুল হয়েছে। অন্য ছবি দিয়ে আবার চেষ্টা করুন।'); }
+      $('go').disabled = false; $('go').textContent = 'ছবি কমান';
+      if (!best) return;
+      if (outUrl) URL.revokeObjectURL(outUrl);
+      outUrl = URL.createObjectURL(best.blob);
+      $('out').src = outUrl;
+      $('outInfo').textContent = 'নতুন সাইজ: ' + fmt(best.blob.size) + ' · ' + best.w + '×' + best.h + ' px';
+      const dl = $('dl'); dl.href = outUrl; dl.download = fileName + '-' + Math.round(target / 1024) + 'kb.jpg';
+      $('result').classList.remove('hidden');
+      if (warn) msg('এই মাপে সাইজ ' + Math.round(target / 1024) + ' KB-র নিচে আনা গেল না। বড় KB দিন বা মাপ ছোট করুন।');
+      $('result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    if (ADS.publisher && ADS.slot) {
+      const sc = document.createElement('script'); sc.async = true; sc.crossOrigin = 'anonymous';
+      sc.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADS.publisher;
+      document.head.appendChild(sc);
+      const box = $('ad');
+      box.innerHTML = '<p class="text-[10px] uppercase tracking-widest text-ink/40 mb-1">Advertisement</p><ins class="adsbygoogle" style="display:block" data-ad-client="' + ADS.publisher + '" data-ad-slot="' + ADS.slot + '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+      box.classList.remove('hidden');
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+    }
+  </script>
+</body>
+</html>
