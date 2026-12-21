@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ডিপি বানান | গোল ও চৌকো প্রোফাইল ছবি ক্রপ টুল — VibeNest</title>
+<meta name="description" content="ফ্রি টুল: ছবি কেটে গোল বা চৌকো ডিপি বানান। WhatsApp, Instagram ও Facebook প্রোফাইল ছবির জন্য। DP maker, circle crop photo online free." />
+<link rel="canonical" href="https://sebybag-eng.github.io/my-vibenest/dp-maker.html" />
+<meta name="theme-color" content="#2E3A59" />
+<meta property="og:title" content="ডিপি বানান | গোল ও চৌকো প্রোফাইল ছবি ক্রপ টুল" /><meta property="og:description" content="ফ্রি টুল: ছবি কেটে গোল বা চৌকো ডিপি বানান। WhatsApp, Instagram ও Facebook প্রোফাইল ছবির জন্য। DP maker, circle crop photo online free." /><meta property="og:type" content="website" />
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={darkMode:'class',theme:{extend:{colors:{cream:'#F8F5F0',ink:'#1E2433',slatebrand:'#2E3A59',terracotta:'#C1694F',terracottadark:'#A4533B',sand:'#EAE3D8'}}}};
+if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark');
+</script>
+<script src="config.js"></script>
+
+</head>
+<body class="bg-cream text-ink dark:bg-slate-950 dark:text-slate-100 antialiased">
+<header class="border-b border-sand dark:border-slate-800"><div class="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="flex items-center gap-2 font-semibold"><span class="w-8 h-8 rounded-full bg-slatebrand text-cream flex items-center justify-center text-sm font-bold">VN</span><span>VibeNest</span></a>
+<a href="tools.html" class="text-xs font-semibold text-terracotta hover:underline">সব ফ্রি টুল</a></div></header>
+<main class="max-w-3xl mx-auto px-4 py-10 space-y-8">
+<div class="space-y-2"><p class="text-xs font-bold uppercase tracking-widest text-terracotta">Free Tool · ফ্রি টুল</p>
+<h1 class="font-serif text-3xl sm:text-4xl font-bold">ডিপি বানান: গোল বা চৌকো</h1>
+<p class="text-sm sm:text-base text-ink/75 dark:text-slate-300">ছবি বেছে নিন, জুম আর সরিয়ে মুখ ঠিক জায়গায় আনুন, তারপর গোল বা চৌকো ডিপি ডাউনলোড করুন।</p></div>
+<section class="card rounded-3xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 p-6 space-y-4">
+<div><label class="block text-sm font-semibold mb-2" for="file">১. ছবি বেছে নিন</label>
+<input id="file" type="file" accept="image/*" class="block w-full text-sm file:mr-3 file:px-4 file:py-2 file:rounded-full file:border-0 file:bg-slatebrand file:text-white file:font-semibold" /></div>
+<div id="ed" class="hidden space-y-4">
+<div class="flex justify-center"><canvas id="cv" width="320" height="320" class="rounded-xl border border-sand dark:border-slate-700" style="max-width:100%;background:#d9d9d9"></canvas></div>
+<div class="grid sm:grid-cols-2 gap-4">
+<div><label class="block text-xs font-semibold mb-1" for="zoom">জুম</label><input id="zoom" type="range" min="100" max="300" value="100" class="w-full" /></div>
+<div><label class="block text-xs font-semibold mb-1" for="ox">ডানে-বামে সরান</label><input id="ox" type="range" min="-100" max="100" value="0" class="w-full" /></div>
+<div><label class="block text-xs font-semibold mb-1" for="oy">ওপরে-নিচে সরান</label><input id="oy" type="range" min="-100" max="100" value="0" class="w-full" /></div>
+<div class="grid grid-cols-2 gap-3"><div><label class="block text-xs font-semibold mb-1" for="shape">আকার</label><select id="shape" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm"><option value="circle">গোল</option><option value="square">চৌকো</option></select></div>
+<div><label class="block text-xs font-semibold mb-1" for="size">মাপ</label><select id="size" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm"><option value="500">500 px</option><option value="800">800 px</option><option value="1080">1080 px</option></select></div></div></div>
+<button id="go" type="button" class="px-6 py-3 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-terracottadark">ডিপি ডাউনলোড করুন (PNG)</button></div>
+</section><section class="space-y-3 text-sm sm:text-base leading-relaxed text-ink/80 dark:text-slate-300"><h2 class="font-serif text-2xl font-bold text-ink dark:text-white">প্রশ্ন ও উত্তর</h2><p><strong>ছবি কি কোথাও আপলোড হয়?</strong><br />না। সব আপনার ব্রাউজারেই হয়।</p><p><strong>গোল ডিপিতে কোণা স্বচ্ছ থাকবে?</strong><br />হ্যাঁ, গোল বেছে নিলে PNG-র কোণা স্বচ্ছ থাকবে, তাই WhatsApp, Instagram আর Telegram-এ ঠিকমতো বসবে।</p></section>
+<div id="ad" class="hidden text-center"></div>
+<section class="space-y-3"><h2 class="font-serif text-xl font-bold">আরও ফ্রি টুল</h2><div class="grid sm:grid-cols-2 gap-3"><a href="photo-size-reducer.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">ছবির সাইজ KB-তে কমান</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">ফর্মের জন্য 20KB, 50KB, 100KB</p></a><a href="image-to-pdf.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">ছবি থেকে PDF বানান</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">একাধিক ছবি এক PDF-এ</p></a><a href="stylish-name.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">স্টাইলিশ নাম জেনারেটর</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">ডিপি ও বায়োর জন্য ফ্যান্সি টেক্সট</p></a><a href="age-calculator.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">বয়স হিসাব করুন</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">জন্মতারিখ থেকে বছর, মাস, দিন</p></a><a href="emi-calculator.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">EMI ক্যালকুলেটর</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">লোনের মাসিক কিস্তি হিসাব</p></a></div></section>
+</main>
+<footer class="border-t border-sand dark:border-slate-800 py-6 text-center text-xs text-ink/60 dark:text-slate-400">© VibeNest · <a href="privacy.html" class="hover:text-terracotta">Privacy Policy</a> · <a href="terms.html" class="hover:text-terracotta">Terms of Use</a> · <a href="index.html#contact" class="hover:text-terracotta">Contact</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=b=>b<1024?b+' B':b<1048576?(b/1024).toFixed(1)+' KB':(b/1048576).toFixed(2)+' MB';
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+(function(){const A=window.ADS;if(!A||!A.publisher||!A.slot)return;const sc=document.createElement('script');sc.async=true;sc.crossOrigin='anonymous';sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+A.publisher;document.head.appendChild(sc);const b=$('ad');b.innerHTML='<p class="text-[10px] uppercase tracking-widest text-ink/40 mb-1">Advertisement</p><ins class="adsbygoogle" style="display:block" data-ad-client="'+A.publisher+'" data-ad-slot="'+A.slot+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';b.classList.remove('hidden');try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}})();
+
+let img=null,nm='dp';
+function render(c,size){const x=c.getContext('2d');x.clearRect(0,0,size,size);if(!img)return;x.save();
+ if($('shape').value==='circle'){x.beginPath();x.arc(size/2,size/2,size/2,0,Math.PI*2);x.clip();}
+ const z=$('zoom').value/100,iw=img.naturalWidth,ih=img.naturalHeight,s=Math.max(size/iw,size/ih)*z,w=iw*s,h=ih*s;
+ x.drawImage(img,(size-w)/2+$('ox').value/100*(w-size)/2,(size-h)/2+$('oy').value/100*(h-size)/2,w,h);x.restore();}
+const pv=()=>render($('cv'),320);
+['zoom','ox','oy','shape'].forEach(i=>$(i).addEventListener('input',pv));
+$('file').addEventListener('change',e=>{const f=e.target.files[0];if(!f||!f.type.startsWith('image/'))return;nm=f.name.replace(/\.[^.]+$/,'')||'dp';
+ const i=new Image();i.onload=()=>{img=i;$('ed').classList.remove('hidden');pv();};i.src=URL.createObjectURL(f);});
+$('go').addEventListener('click',()=>{const size=+$('size').value,c=document.createElement('canvas');c.width=c.height=size;render(c,size);
+ c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nm+'-dp.png';document.body.appendChild(a);a.click();a.remove();},'image/png');});
+</script>
+</body></html>

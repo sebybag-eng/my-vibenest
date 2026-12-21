@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EMI ক্যালকুলেটর | লোনের মাসিক কিস্তি হিসাব — VibeNest</title>
+<meta name="description" content="ফ্রি EMI ক্যালকুলেটর: লোনের পরিমাণ, সুদ ও সময় দিয়ে মাসিক কিস্তি, মোট সুদ ও মোট পরিশোধ দেখুন। Loan EMI calculator India." />
+<link rel="canonical" href="https://sebybag-eng.github.io/my-vibenest/emi-calculator.html" />
+<meta name="theme-color" content="#2E3A59" />
+<meta property="og:title" content="EMI ক্যালকুলেটর | লোনের মাসিক কিস্তি হিসাব" /><meta property="og:description" content="ফ্রি EMI ক্যালকুলেটর: লোনের পরিমাণ, সুদ ও সময় দিয়ে মাসিক কিস্তি, মোট সুদ ও মোট পরিশোধ দেখুন। Loan EMI calculator India." /><meta property="og:type" content="website" />
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={darkMode:'class',theme:{extend:{colors:{cream:'#F8F5F0',ink:'#1E2433',slatebrand:'#2E3A59',terracotta:'#C1694F',terracottadark:'#A4533B',sand:'#EAE3D8'}}}};
+if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark');
+</script>
+<script src="config.js"></script>
+
+</head>
+<body class="bg-cream text-ink dark:bg-slate-950 dark:text-slate-100 antialiased">
+<header class="border-b border-sand dark:border-slate-800"><div class="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="flex items-center gap-2 font-semibold"><span class="w-8 h-8 rounded-full bg-slatebrand text-cream flex items-center justify-center text-sm font-bold">VN</span><span>VibeNest</span></a>
+<a href="tools.html" class="text-xs font-semibold text-terracotta hover:underline">সব ফ্রি টুল</a></div></header>
+<main class="max-w-3xl mx-auto px-4 py-10 space-y-8">
+<div class="space-y-2"><p class="text-xs font-bold uppercase tracking-widest text-terracotta">Free Tool · ফ্রি টুল</p>
+<h1 class="font-serif text-3xl sm:text-4xl font-bold">EMI ক্যালকুলেটর</h1>
+<p class="text-sm sm:text-base text-ink/75 dark:text-slate-300">লোনের পরিমাণ, সুদের হার আর সময় লিখুন। মাসিক কিস্তি আর মোট সুদ সঙ্গে সঙ্গে দেখুন।</p></div>
+<section class="card rounded-3xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 p-6 space-y-4"><div class="grid sm:grid-cols-3 gap-4">
+<div><label class="block text-sm font-semibold mb-2" for="amt">লোনের পরিমাণ (₹)</label><input id="amt" type="number" min="0" value="500000" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" /></div>
+<div><label class="block text-sm font-semibold mb-2" for="rate">বার্ষিক সুদ (%)</label><input id="rate" type="number" min="0" step="0.1" value="10" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" /></div>
+<div><label class="block text-sm font-semibold mb-2" for="ten">সময়</label><div class="flex gap-2"><input id="ten" type="number" min="1" value="5" class="w-1/2 px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" /><select id="unit" class="w-1/2 px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm"><option value="y">বছর</option><option value="m">মাস</option></select></div></div></div>
+<button id="go" type="button" class="px-6 py-3 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-terracottadark">কিস্তি হিসাব করুন</button><p id="msg" class="text-sm text-terracotta"></p>
+<div id="res" class="hidden space-y-1 border-t border-sand dark:border-slate-800 pt-4"><p id="emi" class="font-serif text-2xl font-bold"></p><p id="int" class="text-sm"></p><p id="tot" class="text-sm"></p></div></section><section class="space-y-3 text-sm sm:text-base leading-relaxed text-ink/80 dark:text-slate-300"><h2 class="font-serif text-2xl font-bold text-ink dark:text-white">প্রশ্ন ও উত্তর</h2><p><strong>EMI কীভাবে হিসাব হয়?</strong><br />মাসিক কিস্তি = P × r × (1+r)^n ÷ ((1+r)^n − 1)। এখানে P লোনের পরিমাণ, r মাসিক সুদের হার, n মোট মাস।</p><p><strong>ব্যাংকের হিসাবের সঙ্গে মিলবে?</strong><br />সাধারণ লোনের জন্য প্রায় মিলবে। প্রসেসিং ফি বা অন্য চার্জ এতে ধরা হয় না, তাই ব্যাংকের চূড়ান্ত অঙ্ক মিলিয়ে নিন।</p></section>
+<div id="ad" class="hidden text-center"></div>
+<section class="space-y-3"><h2 class="font-serif text-xl font-bold">আরও ফ্রি টুল</h2><div class="grid sm:grid-cols-2 gap-3"><a href="photo-size-reducer.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">ছবির সাইজ KB-তে কমান</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">ফর্মের জন্য 20KB, 50KB, 100KB</p></a><a href="image-to-pdf.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">ছবি থেকে PDF বানান</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">একাধিক ছবি এক PDF-এ</p></a><a href="stylish-name.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">স্টাইলিশ নাম জেনারেটর</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">ডিপি ও বায়োর জন্য ফ্যান্সি টেক্সট</p></a><a href="age-calculator.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">বয়স হিসাব করুন</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">জন্মতারিখ থেকে বছর, মাস, দিন</p></a><a href="dp-maker.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">ডিপি বানান: গোল বা চৌকো</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">প্রোফাইল ছবি কেটে ঠিক করুন</p></a></div></section>
+</main>
+<footer class="border-t border-sand dark:border-slate-800 py-6 text-center text-xs text-ink/60 dark:text-slate-400">© VibeNest · <a href="privacy.html" class="hover:text-terracotta">Privacy Policy</a> · <a href="terms.html" class="hover:text-terracotta">Terms of Use</a> · <a href="index.html#contact" class="hover:text-terracotta">Contact</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=b=>b<1024?b+' B':b<1048576?(b/1024).toFixed(1)+' KB':(b/1048576).toFixed(2)+' MB';
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+(function(){const A=window.ADS;if(!A||!A.publisher||!A.slot)return;const sc=document.createElement('script');sc.async=true;sc.crossOrigin='anonymous';sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+A.publisher;document.head.appendChild(sc);const b=$('ad');b.innerHTML='<p class="text-[10px] uppercase tracking-widest text-ink/40 mb-1">Advertisement</p><ins class="adsbygoogle" style="display:block" data-ad-client="'+A.publisher+'" data-ad-slot="'+A.slot+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';b.classList.remove('hidden');try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}})();
+
+const rs=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+$('go').addEventListener('click',()=>{
+ $('msg').textContent='';const P=+$('amt').value,R=+$('rate').value,T=+$('ten').value,n=$('unit').value==='y'?T*12:T;
+ if(!(P>0)||!(n>0)||R<0){$('msg').textContent='সঠিক সংখ্যা লিখুন।';return;}
+ const r=R/1200;const emi=r===0?P/n:P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);const tot=emi*n;
+ $('emi').textContent='মাসিক কিস্তি: '+rs(emi);$('int').textContent='মোট সুদ: '+rs(tot-P);$('tot').textContent='মোট পরিশোধ: '+rs(tot);$('res').classList.remove('hidden');
+});
+</script>
+</body></html>
