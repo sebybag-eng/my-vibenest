@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>পোস্টার মেকার (নিজের সাইটের বিজ্ঞাপন) — VibeNest — VibeNest</title>
+<meta name="description" content="নিজের সাইটের প্রচারের পোস্টার বানান।" />
+<link rel="canonical" href="https://sebybag-eng.github.io/my-vibenest/poster-maker.html" />
+<meta name="theme-color" content="#2E3A59" />
+<meta property="og:title" content="পোস্টার মেকার (নিজের সাইটের বিজ্ঞাপন) — VibeNest" /><meta property="og:description" content="নিজের সাইটের প্রচারের পোস্টার বানান।" /><meta property="og:type" content="website" />
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={darkMode:'class',theme:{extend:{colors:{cream:'#F8F5F0',ink:'#1E2433',slatebrand:'#2E3A59',terracotta:'#C1694F',terracottadark:'#A4533B',sand:'#EAE3D8'}}}};
+if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark');
+</script>
+<script src="config.js"></script>
+<meta name="robots" content="noindex" />
+</head>
+<body class="bg-cream text-ink dark:bg-slate-950 dark:text-slate-100 antialiased">
+<header class="border-b border-sand dark:border-slate-800"><div class="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between">
+<a href="index.html" class="flex items-center gap-2 font-semibold"><span class="w-8 h-8 rounded-full bg-slatebrand text-cream flex items-center justify-center text-sm font-bold">VN</span><span>VibeNest</span></a>
+<a href="tools.html" class="text-xs font-semibold text-terracotta hover:underline">সব ফ্রি টুল</a></div></header>
+<main class="max-w-3xl mx-auto px-4 py-10 space-y-8">
+<div class="space-y-2"><p class="text-xs font-bold uppercase tracking-widest text-terracotta">Free Tool · ফ্রি টুল</p>
+<h1 class="font-serif text-3xl sm:text-4xl font-bold">পোস্টার মেকার</h1>
+<p class="text-sm sm:text-base text-ink/75 dark:text-slate-300">তোমার নিজের টুলের প্রচারের জন্য ফ্রি পোস্টার বানাও, তারপর Instagram, WhatsApp Status বা Facebook-এ দাও।</p></div>
+<section class="card rounded-3xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 p-6 space-y-4">
+<div><label class="block text-sm font-semibold mb-2" for="tpl">১. কোন টুলের পোস্টার?</label>
+<select id="tpl" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm"></select></div>
+<div><label class="block text-sm font-semibold mb-2" for="hl">২. বড় লেখা</label><input id="hl" type="text" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" /></div>
+<div><label class="block text-sm font-semibold mb-2" for="sub">৩. ছোট লেখা</label><input id="sub" type="text" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" /></div>
+<div><label class="block text-sm font-semibold mb-2" for="btn">৪. বাটনের লেখা</label><input id="btn" type="text" value="এখনই ব্যবহার করুন →" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" /></div>
+<div><label class="block text-sm font-semibold mb-2" for="lnk">৫. লিংক (পোস্টারে যা দেখাবে)</label><input id="lnk" type="text" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm" /></div>
+<div class="grid grid-cols-2 gap-3"><div><label class="block text-xs font-semibold mb-1" for="theme">রং</label><select id="theme" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm"><option value="0">গাঢ় নীল</option><option value="1">টেরাকোটা</option><option value="2">সবুজ</option><option value="3">বেগুনি</option></select></div>
+<div><label class="block text-xs font-semibold mb-1" for="fmt">মাপ</label><select id="fmt" class="w-full px-3.5 py-2 rounded-xl border border-sand dark:border-slate-700 bg-cream/60 dark:bg-slate-950 text-sm"><option value="sq">চৌকো (Instagram/Facebook)</option><option value="st">লম্বা (Story/WhatsApp Status)</option></select></div></div>
+</section>
+<div class="flex justify-center"><canvas id="cv" class="rounded-2xl border border-sand dark:border-slate-700" style="max-width:100%;height:auto;width:360px"></canvas></div>
+<div class="flex flex-wrap gap-3"><button id="dl" type="button" class="px-6 py-3 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-terracottadark">পোস্টার ডাউনলোড (PNG)</button><button id="cap" type="button" class="px-6 py-3 rounded-full bg-slatebrand text-white text-sm font-semibold">ক্যাপশন কপি করুন</button></div>
+<p id="msg" class="text-sm text-terracotta"></p>
+<div id="ad" class="hidden text-center"></div>
+<section class="space-y-3"><h2 class="font-serif text-xl font-bold">আরও ফ্রি টুল</h2><div class="grid sm:grid-cols-2 gap-3"><a href="quiz.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">দৈনিক GK কুইজ</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">বাংলা, हिन्दी, English</p></a><a href="photo-size-reducer.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">ছবির সাইজ KB-তে কমান</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">ফর্মের জন্য 20KB, 50KB, 100KB</p></a><a href="image-to-pdf.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">ছবি থেকে PDF বানান</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">একাধিক ছবি এক PDF-এ</p></a><a href="stylish-name.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">স্টাইলিশ নাম জেনারেটর</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">ডিপি ও বায়োর জন্য ফ্যান্সি টেক্সট</p></a><a href="age-calculator.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">বয়স হিসাব করুন</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">জন্মতারিখ থেকে বছর, মাস, দিন</p></a><a href="dp-maker.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">ডিপি বানান: গোল বা চৌকো</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">প্রোফাইল ছবি কেটে ঠিক করুন</p></a><a href="emi-calculator.html" class="block p-4 rounded-2xl bg-white dark:bg-slate-900 border border-sand dark:border-slate-800 hover:border-terracotta"><p class="font-semibold text-sm">EMI ক্যালকুলেটর</p><p class="text-xs text-ink/60 dark:text-slate-400 mt-1">লোনের মাসিক কিস্তি হিসাব</p></a></div></section>
+</main>
+<footer class="border-t border-sand dark:border-slate-800 py-6 text-center text-xs text-ink/60 dark:text-slate-400">© VibeNest · <a href="privacy.html" class="hover:text-terracotta">Privacy Policy</a> · <a href="terms.html" class="hover:text-terracotta">Terms of Use</a> · <a href="index.html#contact" class="hover:text-terracotta">Contact</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=b=>b<1024?b+' B':b<1048576?(b/1024).toFixed(1)+' KB':(b/1048576).toFixed(2)+' MB';
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+(function(){const A=window.ADS;if(!A||!A.publisher||!A.slot)return;const sc=document.createElement('script');sc.async=true;sc.crossOrigin='anonymous';sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+A.publisher;document.head.appendChild(sc);const b=$('ad');b.innerHTML='<p class="text-[10px] uppercase tracking-widest text-ink/40 mb-1">Advertisement</p><ins class="adsbygoogle" style="display:block" data-ad-client="'+A.publisher+'" data-ad-slot="'+A.slot+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';b.classList.remove('hidden');try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}})();
+
+const B='https://sebybag-eng.github.io/my-vibenest/';
+const TPL=[
+['ছবির সাইজ KB-তে কমান','ফর্মের জন্য 20KB, 50KB, 100KB। ফ্রি, সাইন-আপ ছাড়া।','photo-size-reducer.html'],
+['আজকের GK কুইজ','প্রতিদিন ১০টা প্রশ্ন। বাংলা, हिन्दी, English।','quiz.html'],
+['ছবি থেকে PDF বানান','একাধিক ছবি এক PDF-এ। ফ্রি।','image-to-pdf.html'],
+['স্টাইলিশ নাম বানান','ডিপি ও বায়োর জন্য ১৯টা স্টাইল, এক ক্লিকে কপি।','stylish-name.html'],
+['গোল ডিপি বানান','ছবি কেটে গোল বা চৌকো প্রোফাইল ছবি।','dp-maker.html'],
+['বয়স হিসাব করুন','জন্মতারিখ থেকে বছর, মাস, দিন।','age-calculator.html'],
+['EMI ক্যালকুলেটর','লোনের মাসিক কিস্তি এক নিমেষে।','emi-calculator.html'],
+['নিজের লেখা','','']];
+const TH=[['#2E3A59','#1E2433'],['#C1694F','#7a3a28'],['#047857','#064e3b'],['#6d28d9','#3b0764']];
+const FF='"Noto Sans Bengali","Hind Siliguri","Nirmala UI",system-ui,sans-serif';
+const cv=$('cv'),ctx=cv.getContext('2d');
+$('tpl').innerHTML=TPL.map((t,i)=>'<option value="'+i+'">'+t[0]+'</option>').join('');
+function load(){const t=TPL[+$('tpl').value];$('hl').value=t[0];$('sub').value=t[1];$('lnk').value=(B+t[2]).replace('https://','');draw();}
+function wrap(text,maxW){const ws=text.split(/\s+/).filter(Boolean),L=[];let c='';for(const w of ws){const t=c?c+' '+w:w;if(ctx.measureText(t).width>maxW&&c){L.push(c);c=w;}else c=t;}if(c)L.push(c);return L;}
+function circle(x,y,r){ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();}
+function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function draw(){
+ const sq=$('fmt').value==='sq',W=1080,H=sq?1080:1920,th=TH[+$('theme').value],P=90,MW=W-2*P;
+ cv.width=W;cv.height=H;
+ const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,th[0]);g.addColorStop(1,th[1]);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ ctx.fillStyle='rgba(255,255,255,0.08)';circle(W-100,170,270);circle(90,H-280,210);
+ ctx.fillStyle='#fff';ctx.textBaseline='alphabetic';
+ ctx.font='700 44px '+FF;ctx.fillText('VibeNest',P,sq?130:170);
+ let hs=sq?86:100,y=sq?310:640,lines;
+ do{ctx.font='800 '+hs+'px '+FF;lines=wrap($('hl').value,MW);if(lines.length<=3)break;hs-=6;}while(hs>46);
+ lines.forEach(l=>{ctx.fillText(l,P,y);y+=hs*1.3;});
+ y+=10;ctx.font='500 '+(sq?42:50)+'px '+FF;ctx.globalAlpha=.92;
+ wrap($('sub').value,MW).slice(0,4).forEach(l=>{ctx.fillText(l,P,y);y+=(sq?42:50)*1.5;});ctx.globalAlpha=1;
+ const bt=$('btn').value;ctx.font='700 44px '+FF;const bw=Math.min(MW,ctx.measureText(bt).width+90),by=H-(sq?260:420);
+ ctx.fillStyle='#fff';rr(P,by,bw,110,55);ctx.fill();ctx.fillStyle=th[1];ctx.fillText(bt,P+45,by+72);
+ ctx.fillStyle='rgba(255,255,255,0.85)';ctx.font='500 34px '+FF;ctx.fillText($('lnk').value,P,H-(sq?90:290));
+}
+['tpl'].forEach(i=>$(i).addEventListener('change',load));
+['hl','sub','btn','lnk','theme','fmt'].forEach(i=>$(i).addEventListener('input',draw));
+$('dl').addEventListener('click',()=>{cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='vibenest-poster.png';document.body.appendChild(a);a.click();a.remove();},'image/png');});
+$('cap').addEventListener('click',()=>{const t=$('hl').value+' - '+$('sub').value+'\n👉 https://'+$('lnk').value;
+ const done=()=>{$('msg').textContent='ক্যাপশন কপি হয়েছে';};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done).catch(()=>{});
+ else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();done();}});
+load();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+</script>
+</body></html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sebybag-eng.github.io/my-vibenest/sitemap.xml

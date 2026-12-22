@@ -72,9 +72,9 @@ L('Who wrote the novel Anandamath?','उपन्यास आनंदमठ �
 ];
 const LANGS={bn:'বাংলা',hi:'हिन्दी',en:'English'};
 const UI={
-bn:{q:'প্রশ্ন',next:'পরের প্রশ্ন',finish:'ফলাফল দেখুন',score:'আপনার স্কোর',again:'আরও ১০টা প্রশ্ন খেলুন',share:'WhatsApp-এ শেয়ার করুন',streak:'টানা দিন',right:'সঠিক উত্তর!',wrong:'ভুল হয়েছে। সঠিক উত্তর:',today:'আজকের কুইজ',practice:'প্র্যাকটিস',m1:'আরেকবার চেষ্টা করে দেখুন।',m2:'ভালো হয়েছে!',m3:'দারুণ! প্রায় নিখুঁত।',st:'আমি VibeNest-এর কুইজে {s} পেয়েছি। তুমি কত পাবে?'},
-hi:{q:'प्रश्न',next:'अगला प्रश्न',finish:'परिणाम देखें',score:'आपका स्कोर',again:'10 और प्रश्न खेलें',share:'WhatsApp पर शेयर करें',streak:'लगातार दिन',right:'सही जवाब!',wrong:'गलत। सही जवाब:',today:'आज की क्विज़',practice:'प्रैक्टिस',m1:'फिर से कोशिश करें।',m2:'अच्छा रहा!',m3:'शानदार! लगभग परफेक्ट।',st:'मैंने VibeNest क्विज़ में {s} स्कोर किया। आप कितना करेंगे?'},
-en:{q:'Question',next:'Next question',finish:'See result',score:'Your score',again:'Play 10 more questions',share:'Share on WhatsApp',streak:'Day streak',right:'Correct!',wrong:'Wrong. Correct answer:',today:"Today's quiz",practice:'Practice',m1:'Try again.',m2:'Nice work!',m3:'Great! Almost perfect.',st:'I scored {s} on the VibeNest quiz. Can you beat me?'}};
+bn:{q:'প্রশ্ন',next:'পরের প্রশ্ন',finish:'ফলাফল দেখুন',score:'আপনার স্কোর',again:'আরও ১০টা প্রশ্ন খেলুন',share:'বন্ধুদের সঙ্গে শেয়ার করুন',copy:'লিংক কপি',copied:'লিংক কপি হয়েছে',streak:'টানা দিন',right:'সঠিক উত্তর!',wrong:'ভুল হয়েছে। সঠিক উত্তর:',today:'আজকের কুইজ',practice:'প্র্যাকটিস',m1:'আরেকবার চেষ্টা করে দেখুন।',m2:'ভালো হয়েছে!',m3:'দারুণ! প্রায় নিখুঁত।',st:'আমি VibeNest-এর কুইজে {s} পেয়েছি। তুমি কত পাবে?'},
+hi:{q:'प्रश्न',next:'अगला प्रश्न',finish:'परिणाम देखें',score:'आपका स्कोर',again:'10 और प्रश्न खेलें',share:'दोस्तों के साथ शेयर करें',copy:'लिंक कॉपी',copied:'लिंक कॉपी हो गया',streak:'लगातार दिन',right:'सही जवाब!',wrong:'गलत। सही जवाब:',today:'आज की क्विज़',practice:'प्रैक्टिस',m1:'फिर से कोशिश करें।',m2:'अच्छा रहा!',m3:'शानदार! लगभग परफेक्ट।',st:'मैंने VibeNest क्विज़ में {s} स्कोर किया। आप कितना करेंगे?'},
+en:{q:'Question',next:'Next question',finish:'See result',score:'Your score',again:'Play 10 more questions',share:'Share with friends',copy:'Copy link',copied:'Link copied',streak:'Day streak',right:'Correct!',wrong:'Wrong. Correct answer:',today:"Today's quiz",practice:'Practice',m1:'Try again.',m2:'Nice work!',m3:'Great! Almost perfect.',st:'I scored {s} on the VibeNest quiz. Can you beat me?'}};
 const BTNC='px-6 py-3 rounded-full bg-terracotta text-white text-sm font-semibold hover:bg-terracottadark';
 let lang='bn',set=[],perm=[],cur=0,score=0,picked=[],mode='daily',streakVal=0;
 try{lang=localStorage.getItem('vn_lang')||'bn';}catch(e){}
@@ -90,14 +90,31 @@ function updStreak(){const t=iso(new Date()),y=new Date();y.setDate(y.getDate()-
  s.streak=(s.last===iso(y))?(s.streak||0)+1:1;s.last=t;
  try{localStorage.setItem('vn_quiz',JSON.stringify(s));}catch(e){}
  return s.streak;}
+function copyTxt(t,cb){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(cb).catch(()=>{});}else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}a.remove();cb();}}
+function scoreCard(sc){const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d');const g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,'#2E3A59');g.addColorStop(1,'#1E2433');x.fillStyle=g;x.fillRect(0,0,1080,1080);
+ x.fillStyle='rgba(255,255,255,0.08)';x.beginPath();x.arc(960,170,270,0,7);x.fill();x.beginPath();x.arc(90,820,210,0,7);x.fill();
+ const FF='"Noto Sans Bengali","Hind Siliguri","Nirmala UI",system-ui,sans-serif';x.fillStyle='#fff';x.font='700 44px '+FF;x.fillText('VibeNest',90,130);
+ x.font='700 52px '+FF;x.fillText(UI[lang].today,90,330);x.font='800 260px '+FF;x.fillText(sc,90,600);
+ if(streakVal){x.font='700 56px '+FF;x.fillText('🔥 '+UI[lang].streak+': '+streakVal,90,720);}
+ x.font='500 36px '+FF;x.globalAlpha=.85;x.fillText('sebybag-eng.github.io/my-vibenest/quiz.html',90,980);x.globalAlpha=1;return c;}
+async function shareScore(sc,stext,url){
+ const u=UI[lang],m=$('smsg');
+ try{const blob=await new Promise(r=>scoreCard(sc).toBlob(r,'image/png'));const file=new File([blob],'vibenest-quiz.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:stext});return;}
+ }catch(e){if(e&&e.name==='AbortError')return;}
+ try{if(navigator.share){await navigator.share({text:u.st.replace('{s}',sc),url:url});return;}}catch(e){if(e&&e.name==='AbortError')return;}
+ copyTxt(stext,()=>{m.textContent=u.copied;});}
 function render(){
  const u=UI[lang],box=$('box');
  $('langs').innerHTML=Object.keys(LANGS).map(k=>'<button type="button" data-l="'+k+'" class="lb px-3 py-1.5 rounded-full text-xs font-semibold border '+(k===lang?'bg-slatebrand text-white border-slatebrand':'border-sand dark:border-slate-700')+'">'+LANGS[k]+'</button>').join('');
  document.querySelectorAll('.lb').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.l;try{localStorage.setItem('vn_lang',lang);}catch(e){}render();}));
  if(cur>=set.length){
   const msg=score>=9?u.m3:score>=6?u.m2:u.m1,sc=score+'/'+set.length,url=location.href.split('#')[0].split('?')[0];
-  box.innerHTML='<div class="pt-4 space-y-3"><p class="font-serif text-3xl font-bold">'+u.score+': '+sc+'</p><p class="text-sm">'+msg+'</p>'+(streakVal?'<p class="text-sm font-semibold">🔥 '+u.streak+': '+streakVal+'</p>':'')+'<div class="flex flex-wrap gap-3 pt-2"><a target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(u.st.replace('{s}',sc)+' '+url)+'" class="px-6 py-3 rounded-full bg-emerald-600 text-white text-sm font-semibold">'+u.share+'</a><button id="again" type="button" class="'+BTNC+'">'+u.again+'</button></div></div>';
+  const stext=u.st.replace('{s}',sc)+' '+url;
+  box.innerHTML='<div class="pt-4 space-y-3"><p class="font-serif text-3xl font-bold">'+u.score+': '+sc+'</p><p class="text-sm">'+msg+'</p>'+(streakVal?'<p class="text-sm font-semibold">🔥 '+u.streak+': '+streakVal+'</p>':'')+'<button id="shr" type="button" class="'+BTNC+'">'+u.share+'</button><div class="flex flex-wrap gap-2"><a target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(stext)+'" class="px-4 py-2 rounded-full bg-emerald-600 text-white text-xs font-semibold">WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)+'" class="px-4 py-2 rounded-full bg-blue-600 text-white text-xs font-semibold">Facebook</a><button id="cpl" type="button" class="px-4 py-2 rounded-full border border-sand dark:border-slate-700 text-xs font-semibold">'+u.copy+'</button></div><p id="smsg" class="text-xs text-terracotta"></p><button id="again" type="button" class="mt-2 text-sm font-semibold text-terracotta underline">'+u.again+'</button></div>';
   $('again').addEventListener('click',()=>newSet('p'+Math.random(),'practice'));
+  $('cpl').addEventListener('click',()=>copyTxt(url,()=>{$('smsg').textContent=u.copied;}));
+  $('shr').addEventListener('click',()=>shareScore(sc,stext,url));
   return;}
  const item=BANK[set[cur]],ans=picked[cur];
  let h='<p class="text-xs text-ink/60 dark:text-slate-400 mt-4 mb-2">'+(mode==='daily'?u.today:u.practice)+' · '+u.q+' '+(cur+1)+'/'+set.length+'</p><h2 class="font-serif text-xl sm:text-2xl font-bold mb-4">'+esc(item.q[lang])+'</h2><div class="space-y-2">';
